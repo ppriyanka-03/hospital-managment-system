@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="/static/style.css">
+<title>Payment</title>
+</head>
+<body>
+<div class="box">
+<h2>Payment</h2>
+<p>Total Fee: ₹{{ data[3] }}</p>
+<form method="post">
+<input placeholder="Card Number" required>
+<input placeholder="Expiry" required>
+<input placeholder="CVV" required>
+<button type="submit">Pay Now</button>
+</form>
+</div>
+</body>
+</html>

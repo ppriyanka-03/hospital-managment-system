@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="/static/style.css">
+<title>Admin Panel</title>
+</head>
+<body>
+<div class="box">
+<h2>Admin Panel - Appointments</h2>
+{% for a in appointments %}
+<div class="card">
+<p><b>Patient:</b> {{ a[1] }}</p>
+<p><b>Doctor:</b> {{ a[2] }}</p>
+<p><b>Date:</b> {{ a[3] }}</p>
+<p><b>Time:</b> {{ a[4] }}</p>
+<p><b>Fee:</b> ₹{{ a[5] }}</p>
+</div>
+{% endfor %}
+<a href="/logout">Logout</a>
+</div>
+</body>
+</html>

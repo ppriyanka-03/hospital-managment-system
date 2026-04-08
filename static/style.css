@@ -1,0 +1,43 @@
+body{
+margin:0;
+font-family:Arial;
+background-image:url("https://static.vecteezy.com/system/resources/thumbnails/036/372/442/small/hospital-building-with-ambulance-emergency-car-on-cityscape-background-cartoon-illustration-vector.jpg");
+background-size:cover;
+background-attachment: fixed;
+}
+
+.box{
+width:400px;
+margin:60px auto;
+background:rgba(255,255,255,0.95);
+padding:20px;
+border-radius:10px;
+text-align:center;
+}
+
+input,button{
+width:100%;
+padding:10px;
+margin:8px 0;
+}
+
+button{
+background:#0066cc;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+.card{
+background:#f2f2f2;
+padding:10px;
+margin:10px 0;
+border-radius:5px;
+}
+
+a{
+text-decoration:none;
+display:block;
+margin:5px 0;
+color:#0066cc;
+}

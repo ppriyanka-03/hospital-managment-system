@@ -6,7 +6,7 @@ A simple web-based application that allows users to book appointments by making 
 
 ## 🚀 Features
 
-- 📅 Book appointments بسهولة
+- 📅 Book appointments 
 - 💳 Payment-based booking system
 - 🔐 User session handling
 - 📊 Simple and clean interface
